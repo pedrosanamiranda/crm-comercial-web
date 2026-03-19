@@ -55,12 +55,12 @@ import {
  * A inicialização com initializeApp, getAuth e getFirestore segue a abordagem modular oficial da Firebase. ([firebase.google.com](https://firebase.google.com/docs/firestore/manage-data/add-data?utm_source=chatgpt.com))
  */
 const firebaseConfig = {
-  apiKey: "COLOCAR_API_KEY",
-  authDomain: "COLOCAR_AUTH_DOMAIN",
-  projectId: "COLOCAR_PROJECT_ID",
-  storageBucket: "COLOCAR_STORAGE_BUCKET",
-  messagingSenderId: "COLOCAR_MESSAGING_SENDER_ID",
-  appId: "COLOCAR_APP_ID",
+  apiKey: "AIzaSyAlXpQnDkyAXUao0eXIpj86zezmLjT9ye4",
+  authDomain: "crmkk-c0b2c.firebaseapp.com",
+  projectId: "crmkk-c0b2c",
+  storageBucket: "crmkk-c0b2c.firebasestorage.app",
+  messagingSenderId: "438137688541",
+  appId: "1:438137688541:web:d5d865e308d404d553e634",
 };
 
 const app = initializeApp(firebaseConfig);
